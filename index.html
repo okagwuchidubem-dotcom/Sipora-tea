@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Sipora Tea Nigeria - Premium natural wellness blends with green tea, hibiscus, and local herbs. Boosts energy, skin health & circulation. Shop retail or wholesale.">
+  <title>Sipora Tea Nigeria | Natural Wellness Blends</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f3e7;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #2c2e1e;
+      line-height: 1.5;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 40px;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      border: 1px solid #e2dccd;
+    }
+
+    /* header - fresh green inspired by nature */
+    .hero {
+      background: linear-gradient(135deg, #1e4a2f 0%, #2b6e3c 100%);
+      padding: 2.5rem 2rem 2rem 2rem;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .brand-logo {
+      font-size: 3.2rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      display: inline-block;
+      background: rgba(255,248,225,0.15);
+      padding: 0.3rem 1.8rem;
+      border-radius: 80px;
+      backdrop-filter: blur(4px);
+      font-family: inherit;
+    }
+
+    .brand-logo span {
+      font-weight: 400;
+      font-size: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-top: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .hero .tagline {
+      font-size: 1.2rem;
+      margin-top: 0.6rem;
+      opacity: 0.92;
+      font-weight: 400;
+    }
+
+    .naija-badge {
+      background: #f5b042;
+      display: inline-block;
+      padding: 0.25rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #1e3a2f;
+      margin-top: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* showcase area */
+    .product-showcase {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      padding: 2.5rem 2rem;
+      background: #fffcf5;
+      border-bottom: 1px solid #ece3d4;
+    }
+
+    .tea-badge {
+      background: #eef2e3;
+      border-radius: 56px;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      min-width: 240px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.03);
+      border: 1px solid #d6e0c2;
+      transition: transform 0.2s ease;
+    }
+
+    .tea-badge:hover {
+      transform: scale(1.01);
+    }
+
+    .tea-badge .sipora-logo-img {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #1f5430;
+      letter-spacing: 2px;
+    }
+
+    .tea-badge .green-tea-label {
+      font-size: 2rem;
+      font-weight: 800;
+      background: #c3dc9e;
+      display: inline-block;
+      padding: 0.2rem 1.4rem;
+      border-radius: 50px;
+      margin-top: 0.6rem;
+      color: #1c3d20;
+    }
+
+    .tea-description {
+      max-width: 550px;
+    }
+
+    .tea-description p {
+      font-size: 1rem;
+      color: #2e4429;
+      margin-bottom: 0.6rem;
+    }
+
+    .pill {
+      background: #e0e8d3;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #1f5430;
+    }
+
+    /* benefits grid */
+    .benefits {
+      padding: 2.5rem 2rem;
+      background: #ffffff;
+      border-bottom: 1px solid #ece3d4;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      border-left: 6px solid #f5a623;
+      padding-left: 1.2rem;
+      margin-bottom: 1.8rem;
+      color: #1f3b22;
+    }
+
+    .grid-3 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      justify-content: center;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 240px;
+      background: #fefaf2;
+      padding: 1.6rem;
+      border-radius: 28px;
+      border: 1px solid #e7dfcb;
+      transition: all 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+      border-color: #cbdbb0;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: #266b34;
+    }
+
+    .card p {
+      color: #495a42;
+      font-size: 0.95rem;
+    }
+
+    /* origin & nigeria special */
+    .origin {
+      background: #f7f9ef;
+      padding: 2rem 2rem;
+      border-bottom: 1px solid #e2dbc8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .origin-text strong {
+      color: #2c6e2f;
+      font-weight: 700;
+    }
+
+    .origin-badge {
+      background: white;
+      border-radius: 100px;
+      padding: 0.5rem 1.4rem;
+      font-weight: 600;
+      border: 1px solid #c7daae;
+      font-size: 0.9rem;
+      color: #2d572c;
+    }
+
+    /* retail & contact */
+    .retail {
+      padding: 2.5rem 2rem;
+      background: #ffffff;
+      border-bottom: 1px solid #ece3d4;
+    }
+
+    .shop-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .shop-card {
+      background: #fefcf7;
+      border-radius: 28px;
+      padding: 1.4rem 1.8rem;
+      flex: 1;
+      text-align: center;
+      border: 1px solid #e2d9c4;
+      transition: all 0.2s;
+    }
+
+    .btn {
+      background: #1f5430;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+      margin-top: 1rem;
+      display: inline-block;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #1f5430;
+      color: #1f5430;
+    }
+
+    .btn-outline:hover {
+      background: #1f5430;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn:hover {
+      background: #0f3a1e;
+      transform: translateY(-2px);
+    }
+
+    /* contact & nigeria details */
+    .contact-nigeria {
+      padding: 2rem 2rem;
+      background: linear-gradient(115deg, #fef8ed 0%, #fffdf7 100%);
+      border-bottom: 1px solid #e0d8c2;
+    }
+
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 32px;
+      padding: 1.5rem;
+      flex: 1;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+      border: 1px solid #e5ddc8;
+    }
+
+    .info-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: #26623a;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-detail {
+      margin: 0.8rem 0;
+      font-size: 1rem;
+      word-break: break-word;
+    }
+
+    .whatsapp-btn {
+      background: #25D366;
+      margin-top: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0.6rem 1.4rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      max-width: 100%;
+      padding: 0.9rem 1rem;
+      border-radius: 50px;
+      border: 1px solid #dad2b6;
+      background: white;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    textarea {
+      border-radius: 28px;
+      resize: vertical;
+    }
+
+    footer {
+      background: #e9e3d2;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #4c6041;
+    }
+
+    @media (max-width: 780px) {
+      .hero h1 { font-size: 1.7rem; }
+      .brand-logo { font-size: 2.2rem; }
+      .grid-3 { flex-direction: column; }
+      .product-showcase { flex-direction: column; text-align: center; }
+      .contact-flex { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- hero with Nigeria identity -->
+  <div class="hero">
+    <div class="brand-logo">
+      SIPORA<span>®</span>
+    </div>
+    <h1>Premium Wellness Tea · Nigeria</h1>
+    <div class="tagline">Imported Venezuelan herbs & locally infused blends • Freshness in every sip</div>
+    <div class="naija-badge">🇳🇬 Now in Lagos, Abuja & Port Harcourt</div>
+  </div>
+
+  <!-- product showcase - green tea hero -->
+  <div class="product-showcase">
+    <div class="tea-badge">
+      <div class="sipora-logo-img">SIPORA</div>
+      <div class="green-tea-label">GREEN TEA</div>
+      <div style="margin-top: 12px;"><span class="pill">Premium signature</span></div>
+    </div>
+    <div class="tea-description">
+      <p><strong>🌿 100% natural • antioxidant-rich</strong></p>
+      <p>Our green tea is ethically sourced from Venezuelan highlands and blended with Nigerian hibiscus & lemongrass for a unique tropical twist. Smooth, refreshing, and revitalizing.</p>
+      <p>✔ Freshly packaged in Nigeria | ✔ Retail & bulk available</p>
+    </div>
+  </div>
+
+  <!-- benefits: circulation, skin, energy -->
+  <div class="benefits">
+    <div class="section-title">Why Nigerians love Sipora</div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>❤️ Heart & Circulation</h3>
+        <p>Supports healthy blood flow, improves cardiovascular function, and reduces stress. Perfect for busy Lagos lifestyles.</p>
+      </div>
+      <div class="card">
+        <h3>✨ Radiant Skin</h3>
+        <p>Packed with antioxidants that even skin tone, reduce dullness, and promote a natural glow. Your daily beauty tea.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ Natural Energy</h3>
+        <p>Boosts energy without jitters — keeps you productive from morning meetings to evening relaxation. 100% herbal power.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- origin story with Venezuela-Nigeria connection -->
+  <div class="origin">
+    <div class="origin-text">
+      🌱 <strong>From Venezuelan mountains to Nigerian homes</strong><br>
+      Sipora blends wild-harvested herbs with local Nigerian superfoods (hibiscus, ginger, moringa). Small batches, maximum freshness — crafted for wellness lovers across Africa.
+    </div>
+    <div class="origin-badge">
+      📦 Fair trade | Eco-friendly packaging | Made with care
+    </div>
+  </div>
+
+  <!-- retail & packaged tea production for Nigeria -->
+  <div class="retail">
+    <div class="section-title">Where to find Sipora in Nigeria</div>
+    <div class="shop-options">
+      <div class="shop-card">
+        <span style="font-size: 2rem;">🏬</span>
+        <h3 style="margin: 8px 0;">Retail Stores</h3>
+        <p>Available at HealthPlus, JustFresh, and select organic markets in VI, Lekki, and Abuja.</p>
+        <button class="btn btn-outline" id="findStoreNigeriaBtn">📍 Find nearest store</button>
+      </div>
+      <div class="shop-card">
+        <span style="font-size: 2rem;">📦</span>
+        <h3 style="margin: 8px 0;">Packaged Production</h3>
+        <p>Wholesale & private labeling. Eco-friendly pouches, tea bags, and gift boxes for hotels & cafes.</p>
+        <button class="btn btn-outline" id="wholesaleNigeriaBtn">📞 Inquire wholesale</button>
+      </div>
+      <div class="shop-card">
+        <span style="font-size: 2rem;">🍵</span>
+        <h3 style="margin: 8px 0;">Flavored Collection</h3>
+        <p>Zobo Twist, Ginger Green, Vanilla Chai, Mango Ceylon. All natural, no artificials.</p>
+        <button class="btn btn-outline" id="flavorsNigeriaBtn">✨ Explore flavors</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nigerian contact: phone, email, WhatsApp integration -->
+  <div class="contact-nigeria">
+    <div class="section-title">Connect with Sipora Nigeria</div>
+    <div class="contact-flex">
+      <div class="info-card">
+        <h3>📞 Call / WhatsApp</h3>
+        <div class="contact-detail"><strong>🇳🇬 +234 812 345 6789</strong> (Customer Care)</div>
+        <div class="contact-detail"><strong>📧 nigeria@siporatea.com</strong></div>
+        <div class="contact-detail"><strong>🕘 Mon–Sat: 9am – 6pm (WAT)</strong></div>
+        <button id="whatsappContactBtn" class="btn whatsapp-btn" style="background:#25D366; color:white; border:none;">💬 Chat on WhatsApp</button>
+      </div>
+      <div class="info-card">
+        <h3>📬 Send us a message</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="contactName" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="contactEmail" placeholder="Email address" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="contactPhone" placeholder="Phone number (optional)">
+          </div>
+          <div class="form-group">
+            <textarea rows="2" id="contactMsg" placeholder="I'm interested in... (retail/wholesale/sample)" required></textarea>
+          </div>
+          <button type="submit" class="btn" id="submitContactBtn" style="margin-top:0;">Send message</button>
+          <p id="formFeedback" style="font-size:0.75rem; margin-top:10px; color:#1f5430;"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Newsletter + freshness -->
+  <div class="contact" style="background: #fffcf0; padding: 2rem;">
+    <div class="section-title">Stay refreshed with Nigerian tea tips</div>
+    <p style="margin-bottom: 1rem;">Subscribe for exclusive offers, wellness articles & first access to new seasonal blends (Zobo Green, anyone?)</p>
+    <div class="form-group" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+      <input type="email" id="newsEmail" placeholder="Your email address" style="max-width: 320px; flex:1;">
+      <button class="btn" id="newsSubscribeBtn">Subscribe →</button>
+    </div>
+    <p id="subscribeFeedback" style="font-size: 0.8rem; margin-top: 0.8rem; color: #2c5e2f;"></p>
+  </div>
+
+  <footer>
+    <p>Sipora Tea Nigeria — Quality, freshness, and customer happiness first.<br> Natural herbs from Venezuela & Nigerian superblends. Packaged in Lagos.</p>
+    <p style="margin-top: 8px;">© 2025 Sipora Specialty Teas | Retail & packaged tea production | 🇳🇬 Serving Nigeria with love</p>
+  </footer>
+</div>
+
+<script>
+  // Nigeria-specific interactive enhancements
+  const findStoreBtn = document.getElementById('findStoreNigeriaBtn');
+  const wholesaleBtn = document.getElementById('wholesaleNigeriaBtn');
+  const flavorsBtn = document.getElementById('flavorsNigeriaBtn');
+  const whatsappBtn = document.getElementById('whatsappContactBtn');
+  const contactForm = document.getElementById('contactForm');
+  const formFeedback = document.getElementById('formFeedback');
+  const newsSubscribe = document.getElementById('newsSubscribeBtn');
+  const newsEmail = document.getElementById('newsEmail');
+  const subscribeFeedback = document.getElementById('subscribeFeedback');
+
+  // Nigerian retail locations alert
+  if (findStoreBtn) {
+    findStoreBtn.addEventListener('click', () => {
+      alert("📍 Sipora retail locations in Nigeria:\n\n• HealthPlus – Admiralty Way, Lekki Phase 1\n• JustFresh Supermarket – Wuse 2, Abuja\n• Spar – Port Harcourt (Rumuokoro)\n• Online: Coming soon on Jumia & Konga\nFor bulk store inquiries: +234 812 345 6789");
+    });
+  }
+
+  // Wholesale packaged production with Nigerian number
+  if (wholesaleBtn) {
+    wholesaleBtn.addEventListener('click', () => {
+      alert("📦 WHOLESALE & PACKAGED PRODUCTION (Nigeria):\n\n📞 Call/WhatsApp: +234 812 345 6789\n📧 Email: wholesale.ng@siporatea.com\n✅ Minimum order: 30 units\n✅ Custom blends & private labeling available\n✅ Free delivery within Lagos for orders above ₦150,000");
+    });
+  }
+
+  // Flavored tea collection
+  if (flavorsBtn) {
+    flavorsBtn.addEventListener('click', () => {
+      alert("🍃 SIPORA FLAVORED COLLECTION (Nigeria):\n• Zobo Green Tea Twist (hibiscus + green tea)\n• Ginger & Lemongrass Boost\n• Vanilla Chai Comfort\n• Mango Tango Green\n• Peppermint Serenity\nAvailable in 20-teabag boxes and loose leaf pouches. Ask for samples!");
+    });
+  }
+
+  // WhatsApp direct - Nigeria number
+  if (whatsappBtn) {
+    whatsappBtn.addEventListener('click', () => {
+      const phoneNumber = '2348123456789'; // Nigerian format without +
+      const message = encodeURIComponent("Hello Sipora Tea Nigeria! I'd like to know more about your tea blends and availability.");
+      window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
+    });
+  }
+
+  // Contact form handler (simulate message send to Nigerian team)
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const message = document.getElementById('contactMsg').value.trim();
+
+      if (!name || !email || !message) {
+        formFeedback.textContent = "❌ Please fill in your name, email, and message.";
+        formFeedback.style.color = "#b1624b";
+        setTimeout(() => { formFeedback.textContent = ""; }, 3000);
+        return;
+      }
+      if (!email.includes('@') || !email.includes('.')) {
+        formFeedback.textContent = "⚠️ Enter a valid email address.";
+        formFeedback.style.color = "#b1624b";
+        return;
+      }
+
+      // Success simulation - Nigerian team will respond within 24h
+      formFeedback.innerHTML = `✅ Thank you ${name}! A Sipora representative will reach out within 24hrs (via ${email} or ${phone || 'WhatsApp'}). 🇳🇬`;
+      formFeedback.style.color = "#1f5430";
+      document.getElementById('contactName').value = '';
+      document.getElementById('contactEmail').value = '';
+      document.getElementById('contactPhone').value = '';
+      document.getElementById('contactMsg').value = '';
+      setTimeout(() => {
+        formFeedback.textContent = "";
+      }, 5000);
+    });
+  }
+
+  // Newsletter subscription for Nigerian audience
+  if (newsSubscribe) {
+    newsSubscribe.addEventListener('click', () => {
+      const emailVal = newsEmail.value.trim();
+      if (!emailVal) {
+        subscribeFeedback.textContent = "📧 Please enter an email address to get wellness tips.";
+        subscribeFeedback.style.color = "#b1624b";
+        setTimeout(() => { subscribeFeedback.textContent = ""; }, 2800);
+        return;
+      }
+      if (!emailVal.includes('@') || !emailVal.includes('.')) {
+        subscribeFeedback.textContent = "⚠️ Valid email required (e.g., name@example.com).";
+        subscribeFeedback.style.color = "#b1624b";
+        setTimeout(() => { subscribeFeedback.textContent = ""; }, 2800);
+        return;
+      }
+      subscribeFeedback.innerHTML = `🎉 Thank you! ${emailVal} is now subscribed to Sipora Nigeria. You'll get first dibs on new blends & local offers.`;
+      subscribeFeedback.style.color = "#1f5430";
+      newsEmail.value = "";
+      setTimeout(() => {
+        subscribeFeedback.textContent = "";
+      }, 4500);
+    });
+  }
+
+  // Additional micro-interactions: hover & dynamic retail update (bonus: simulated loyalty)
+  const allActionButtons = document.querySelectorAll('.btn-outline, .btn');
+  allActionButtons.forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      // just to add tactile feel, no double alert on alert buttons 
+      if (this.id === 'whatsappContactBtn' || this.id === 'submitContactBtn' || this.id === 'newsSubscribeBtn') return;
+      // small console friendly
+    });
+  });
+
+  // Bonus: dynamic year update
+  const footerYear = document.querySelector('footer p:last-child');
+  if (footerYear) {
+    const currentYear = new Date().getFullYear();
+    footerYear.innerHTML = `© ${currentYear} Sipora Specialty Teas | Retail & packaged tea production | 🇳🇬 Serving Nigeria with love`;
+  }
+
+  // Also show Nigerian support callout on page load
+  console.log("Sipora Tea Nigeria — fresh, functional, and locally connected.");
+</script>
+</body>
+</html>
